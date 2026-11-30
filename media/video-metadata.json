@@ -1,0 +1,19 @@
+{
+  "file": "rdk-edge-guardian-stage3-2026-12-01.mp4",
+  "duration_seconds": 201.067,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio_track_present": false,
+  "bytes": 9790414,
+  "sha256": "986966e32b6aebd340fd0a2d4a522cf911e8b36debc34b6cd7845af452762096",
+  "approved_source_sha256": "e67b1bc92153e035d9dc449165842840c888c591fd1078518388d1b489f57a1e",
+  "encoding": "Smaller delivery encode of the participant-approved video; no narration or other audio added",
+  "maximum_original_frame_timestamp_difference_seconds": 0.0003330000000119071,
+  "end_card_hold_restored": true,
+  "full_decode_check_passed": true,
+  "ai_continuous_excerpts_seconds": [
+    41.59264820200406,
+    34.46179544299957
+  ]
+}

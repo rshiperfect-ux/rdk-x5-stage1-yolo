@@ -4,7 +4,11 @@ Robotics Dream Keeper Challenge 2026 Winter project. Stage 1 brings up an RDK X5
 
 ## Stage 3: run and review
 
-Public evidence is limited to reports, summary tables and eight approved scene stills. Raw telemetry and system/IP logs are retained privately. Network addresses in examples are illustrative; use your own board address.
+Public evidence includes reports, summary tables, eight approved scene stills and the approved edited demonstration video. Raw telemetry and system/IP logs are excluded from the main branch. Network addresses in examples are illustrative; use your own board address.
+
+**[Watch/download the 3:21 demonstration](https://raw.githubusercontent.com/rshiperfect-ux/rdk-x5-stage1-yolo/main/media/rdk-edge-guardian-stage3-2026-12-01.mp4)** · [Video details and Thai captions](media/README.md)
+
+The 1080p video shows the actual board/camera and two continuous AI excerpts (41.59 s and 34.46 s), separated by a caption card. It has English text and no audio. The camera inventory label is obscured. Published benchmark results and their limits are explained separately from the recorded demonstration.
 
 The selected public package passed all **34 unit/evidence tests** on the RDK X5. Dependency imports and launch-argument discovery also succeeded; see [package validation and limits](docs/public-package-validation.md).
 
@@ -21,7 +25,7 @@ Start with the **[Quick Start](docs/quick-start.md)** for clone, dependencies, l
 
 Model/runtime: YOLOv5s, 672×672 NV12, DNN 1.24.5 / HBRT 3.15.55 on the RDK X5 BPU. CPU work includes capture, postprocessing, ROS transport, tracking/rules and viewing. Results apply to the tested scene; processing latency excludes sensor exposure/raw capture/browser display. Camera/microphone timing uses application receipt stamps, not hardware synchronization or sound classification.
 
-[Source and summarized evidence](evidence/README.md) are provided with their measurement limits. **Final public demo video, community announcement and Stage 3 showcase submission are pending.** The [Thai demo script with English captions](docs/stage3-demo-script-th.md) is preparation, not a submitted video.
+[Source and summarized evidence](evidence/README.md) are provided with their measurement limits. **The approved demonstration video is public; the final community announcement and Stage 3 showcase submission are pending.** The [Thai script](docs/stage3-demo-script-th.md) records the preparation plan and links to the published edit.
 
 ## Stage 2 design package
 

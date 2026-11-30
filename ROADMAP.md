@@ -36,7 +36,7 @@ The dates above are the original design schedule. Actual progress is recorded se
 
 - [Short-entry validation](docs/brief-crossings-2026-11-30.md) found five qualified detected appearances without an early alert across eight total attempts. Two longer attempts alerted after the two-second threshold; a boundary attempt is retained separately. Nine evidence-check regression tests passed.
 
-Source, evidence and reproducible commands are included in this repository. The next gates are recording/reviewing the demonstration video and completing the final submission links. [Implementation status](docs/implementation-status.md) reconciles actual interfaces with the proposal. A successful benchmark or recovery test alone does not establish Stage 3 completion.
+Source, summarized evidence, reproducible commands and the [approved edited demonstration](media/README.md) are included. The next gate is completing the final community announcement and showcase submission links. [Implementation status](docs/implementation-status.md) reconciles actual interfaces with the proposal. A successful benchmark or recovery test alone does not establish Stage 3 completion.
 
 ## Weekly decision gates
 

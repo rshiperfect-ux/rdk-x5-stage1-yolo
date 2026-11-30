@@ -16,7 +16,7 @@ The Stage 2 proposal and architecture describe design targets. This page records
 | Stable long-running operation | 30-minute vision run; buffer-ownership correction followed by a ten-minute run with flat sampled detector RSS | Earlier 30-minute run predates the patch; a later near-three-hour process observation is not a continuous benchmark |
 | Sensor fusion / timing | [Five-minute concurrent hardware test](sensor-timing-2026-11-30.md): 3,000 audio/timing messages, receipt-delta p95 109.710 ms, three controlled sound responses; microphone subsequently stopped | Application receipt times only; no hardware synchronization, sound classification or decision fusion |
 | Local processing / privacy | BPU inference and rules execute on the board; no cloud inference or automatic video/audio files | LAN HTTP preview intentionally sends images to a viewing computer. ROS image/result topics also contain images; runtime is not authenticated for an untrusted network |
-| Reproducible final release | Source, tests, summarized evidence and [Quick Start](quick-start.md) are included in this repository | Final public video, Discord post and showcase update remain |
+| Reproducible final release | Source, tests, summarized evidence, [approved video](../media/README.md) and [Quick Start](quick-start.md) are included | Final Discord announcement and showcase update remain |
 
 ## Interpreting the measurements
 
@@ -28,5 +28,5 @@ The [audio timing prototype](audio-timing-prototype.md), now checked on hardware
 
 ## Remaining execution order
 
-1. Record and review the final demonstration using the [prepared script](stage3-demo-script-th.md).
-2. Publish the actual video URL, then complete the final community announcement and showcase update before claiming Stage 3 submission complete.
+1. The participant reviewed and authorized the [edited demonstration](../media/README.md) for public GitHub publication.
+2. Complete the final community announcement and showcase update before claiming Stage 3 submission complete.

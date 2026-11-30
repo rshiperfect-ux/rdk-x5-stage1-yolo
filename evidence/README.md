@@ -1,6 +1,6 @@
 # Evidence publication scope
 
-The public project contains source code, reproducible commands, measured summary tables and eight approved test-scene stills. The participant chose to keep raw telemetry and system/IP logs private. No raw CSV/JSONL, audio, video, per-frame tracking data, operator conversation records or new process logs are included. Stage 1 artifacts already public remain in repository history.
+The public project contains source code, reproducible commands, measured summary tables, eight approved test-scene stills and an [approved edited demonstration video](../media/README.md). The participant chose to exclude raw telemetry and system/IP logs from the main branch. No raw CSV/JSONL, original audio, unedited source footage, per-frame tracking data, operator conversation records or new process logs are included. Stage 1 artifacts already public remain in repository history.
 
 [Experiment summaries](ros2_benchmarks/) link to the complete narrative reports, including all eight short-entry attempts and their limitations. Results apply to the tested scene, not general detection accuracy or certified safety.
 

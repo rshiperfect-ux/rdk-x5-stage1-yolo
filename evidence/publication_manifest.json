@@ -1,6 +1,6 @@
 {
-  "scope": "Public source, reports, summaries and eight explicitly approved stills; raw telemetry and system/IP logs excluded",
-  "prepared_on": "2026-11-30",
+  "scope": "Public source, reports, summaries, eight explicitly approved stills and the participant-approved silent demonstration video; raw telemetry and system/IP logs excluded from main",
+  "prepared_on": "2026-12-01",
   "files": [
     {
       "path": ".gitignore",
@@ -13,14 +13,39 @@
       "sha256": "b9d33758598780bcb1a0ddbf0f6e1b346360e4d7141fdd6aadf6b2d757987bc7"
     },
     {
+      "path": "ENGINEERING_PLAN.md",
+      "bytes": 6133,
+      "sha256": "4addbc82960288369fd615848e9fa1c142e6cd689c19d7b92448924104c91697"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 575,
+      "sha256": "69624a4ecb741e28b75d7f88d9613bab2fee7b54b6f16a1461cd9c474da27fe5"
+    },
+    {
+      "path": "PROPOSAL.md",
+      "bytes": 5619,
+      "sha256": "762e6919672f09af82d27c6f28c9eb26292bd166f61ed1b8667c4bd54cb50c89"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11357,
+      "sha256": "80756c1028119bd6a8830f54be843bba3d313b7ff718448b7100eda56f0af335"
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 5994,
+      "sha256": "c660f60111eb4c230f09783dff269ae693ae3a7233b9fed4e8a26d7acdf33d0b"
+    },
+    {
       "path": "docs/audio-timing-prototype.md",
       "bytes": 3870,
       "sha256": "08de67a6fdf836106e6ede952210d99ce390169aa616896f272580173298f1c8"
     },
     {
       "path": "docs/benchmark.md",
-      "bytes": 10426,
-      "sha256": "91bf0518c2e3dce40f08d34a9cde0adc0c56143f597abeaa69345d0d3a667092"
+      "bytes": 10493,
+      "sha256": "f43d82c62f2610bbae93de1850a678c5bd3cf0ef1f4cf75d6a986f00038ad5a8"
     },
     {
       "path": "docs/brief-crossings-2026-11-30.md",
@@ -44,8 +69,8 @@
     },
     {
       "path": "docs/implementation-status.md",
-      "bytes": 4892,
-      "sha256": "ef3e0571f5cf1401c9ebb8c5d82f61e81a05caf7539ebb525ab79f14718f26ed"
+      "bytes": 4891,
+      "sha256": "0f7c7358fbc83dc3cb74560a5ba1d66def37698bd0480f5dcc43ba94fc6c07d2"
     },
     {
       "path": "docs/live-ai-preview.md",
@@ -64,8 +89,8 @@
     },
     {
       "path": "docs/ros2-prototype.md",
-      "bytes": 6999,
-      "sha256": "f87829fb265eb657d9d78d9897f7d1038dd845b452cf054fecb3b10d3c212ff0"
+      "bytes": 7109,
+      "sha256": "b6f958240f057c1cb22c56b7210c2cdd745e5f9195f418fb0adc1319b7a654b8"
     },
     {
       "path": "docs/sensor-timing-2026-11-30.md",
@@ -74,8 +99,8 @@
     },
     {
       "path": "docs/stage3-demo-script-th.md",
-      "bytes": 9563,
-      "sha256": "fe3e227e42dc492bda07a8fd2e8e527641de93388e5084104d1b8e470463c5fa"
+      "bytes": 10024,
+      "sha256": "f85959a5f788f5158f13bb64b8eef1ca9dae393ddf5f98517fe72047d4e2d420"
     },
     {
       "path": "docs/usb-recovery-2026-11-30.md",
@@ -88,14 +113,14 @@
       "sha256": "720fb2e12bd18ee113b926076a4930e0edc8e65ee9cbd2d95b8f58651d5765e9"
     },
     {
-      "path": "ENGINEERING_PLAN.md",
-      "bytes": 6133,
-      "sha256": "4addbc82960288369fd615848e9fa1c142e6cd689c19d7b92448924104c91697"
+      "path": "evidence/README.md",
+      "bytes": 1298,
+      "sha256": "f3cb77a0f41cc5ae4004f31b5a4f1efbf8a56f22dc737f7fe269462ddac34d59"
     },
     {
-      "path": "evidence/README.md",
-      "bytes": 1193,
-      "sha256": "225a477182a87130e2b5978b16636e54f3fdd903ad2ea1acd37cfd0ef9aff994"
+      "path": "evidence/ros2_benchmarks/README.md",
+      "bytes": 990,
+      "sha256": "bdc6f8833eefc493ecfee289a008953499aa5b10a8eba5353fd101d045b4bed7"
     },
     {
       "path": "evidence/ros2_benchmarks/benchmark_30_requested/README.md",
@@ -123,14 +148,14 @@
       "sha256": "59cd967c52f9009d559e5a79550ed2127ef1c33712643188029010ba57106716"
     },
     {
-      "path": "evidence/ros2_benchmarks/empty_zone_20261130_182917/end_scene.jpg",
-      "bytes": 57722,
-      "sha256": "7b4ef93e9ab806a64fb5277de4f6822ffff42c0dd1dbd9aff3cb77bddb0b0a9d"
-    },
-    {
       "path": "evidence/ros2_benchmarks/empty_zone_20261130_182917/README.md",
       "bytes": 452,
       "sha256": "b2db5730337aacd905d6ed4a469ed1b85cd17bde440c72b748f2fdc40a6a1111"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/empty_zone_20261130_182917/end_scene.jpg",
+      "bytes": 57722,
+      "sha256": "7b4ef93e9ab806a64fb5277de4f6822ffff42c0dd1dbd9aff3cb77bddb0b0a9d"
     },
     {
       "path": "evidence/ros2_benchmarks/empty_zone_20261130_182917/start_scene.jpg",
@@ -153,11 +178,6 @@
       "sha256": "93413220eae1c30e1dd58a66e989632190b59439f78b0014911e97bae7662b8a"
     },
     {
-      "path": "evidence/ros2_benchmarks/README.md",
-      "bytes": 990,
-      "sha256": "bdc6f8833eefc493ecfee289a008953499aa5b10a8eba5353fd101d045b4bed7"
-    },
-    {
       "path": "evidence/ros2_benchmarks/sensor_timing_20261130_232235/README.md",
       "bytes": 542,
       "sha256": "b3d3a41036341da3a7385267cd9d479dd258730a38244b749c8cf452b71b5662"
@@ -178,24 +198,24 @@
       "sha256": "b1df8eed16b1af0f4857631bf7aa0d22fbd48f297800289a530fea02604e5405"
     },
     {
-      "path": "evidence/ros2_benchmarks/usb_recovery_20261130_184203/end_annotated.jpg",
-      "bytes": 72573,
-      "sha256": "a148004314e33c30529561348f57af42aa52880002a936bbb9ff9ea84b39b74f"
-    },
-    {
       "path": "evidence/ros2_benchmarks/usb_recovery_20261130_184203/README.md",
       "bytes": 497,
       "sha256": "3f71947830f5431f8b1eb0d45876990b0ce729b5dedb02699ce569f6f6e2a517"
     },
     {
-      "path": "evidence/ros2_benchmarks/zone_trials_20261130_175627/end_annotated.jpg",
-      "bytes": 61299,
-      "sha256": "beaa4164ace21c5e9cff6f9f8b2b40f0b106aec04bce36d923855a6b603a6ba0"
+      "path": "evidence/ros2_benchmarks/usb_recovery_20261130_184203/end_annotated.jpg",
+      "bytes": 72573,
+      "sha256": "a148004314e33c30529561348f57af42aa52880002a936bbb9ff9ea84b39b74f"
     },
     {
       "path": "evidence/ros2_benchmarks/zone_trials_20261130_175627/README.md",
       "bytes": 446,
       "sha256": "22b8055faadb4062cf56cff0a9b8fe48472d143d19646d00fac4862748e0e051"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/zone_trials_20261130_175627/end_annotated.jpg",
+      "bytes": 61299,
+      "sha256": "beaa4164ace21c5e9cff6f9f8b2b40f0b106aec04bce36d923855a6b603a6ba0"
     },
     {
       "path": "evidence/stage3_runtime_versions.json",
@@ -208,29 +228,29 @@
       "sha256": "c3659f138b60c13cdef1cb473281b4fe111ac31de434eb2d43dc807dc2649243"
     },
     {
-      "path": "LICENSE",
-      "bytes": 575,
-      "sha256": "69624a4ecb741e28b75d7f88d9613bab2fee7b54b6f16a1461cd9c474da27fe5"
+      "path": "media/README.md",
+      "bytes": 2542,
+      "sha256": "0ab3a385f1f7f67a4470ce20d0bd413bdb8b232951b18db9dae9836fc25dff6f"
     },
     {
-      "path": "PROPOSAL.md",
-      "bytes": 5619,
-      "sha256": "762e6919672f09af82d27c6f28c9eb26292bd166f61ed1b8667c4bd54cb50c89"
+      "path": "media/rdk-edge-guardian-stage3-2026-12-01.mp4",
+      "bytes": 9790414,
+      "sha256": "986966e32b6aebd340fd0a2d4a522cf911e8b36debc34b6cd7845af452762096"
     },
     {
-      "path": "README.md",
-      "bytes": 10759,
-      "sha256": "43c403b3a41506d6c3aef1246b27843c06add51d7ebf1f4938c84f1d1eea6f37"
+      "path": "media/rdk-edge-guardian-stage3-th.srt",
+      "bytes": 2734,
+      "sha256": "0250ca1c9aac5dc11ce6126bf6a1b5a90880c4224a08b8b805f438a17401d6d5"
+    },
+    {
+      "path": "media/video-metadata.json",
+      "bytes": 737,
+      "sha256": "7b474cd5cd1e4f34438bb2f9c821b9cc4b99ad371a176a7792cf724a6655ed73"
     },
     {
       "path": "requirements.txt",
       "bytes": 162,
       "sha256": "21eae40a9566ebd3dff31647fd1f11bfed89293071b5c3b24e75bddfbea04875"
-    },
-    {
-      "path": "ROADMAP.md",
-      "bytes": 5962,
-      "sha256": "63753ac1f607dc6ccba1fa93b829c94bacaff0345c06cfe984e1342a661d5702"
     },
     {
       "path": "src/ai_live_preview.py",
