@@ -21,6 +21,23 @@ This roadmap is dated from the Stage 2 work start on November 19, 2026. Required
 | Dec 14 | Final submission | Update Discord and showcase PR with Stage 3 links | All official Stage 3 deliverables linked |
 | Dec 15 | Final buffer | Correct broken links or organizer-requested details | Submission complete before final close |
 
+## Measured progress — November 30
+
+The dates above are the original design schedule. Actual progress is recorded separately here:
+
+- Stage 2 showcase [PR #13](https://github.com/D-Robotics/Robotics-Dream-Keeper-Challenge-Winter/pull/13) was merged on November 20.
+- Four ROS 2 processes run the camera ingress, BPU detector, CPU tracker/rules, and viewer. The prototype uses CompressedImage and versioned JSON String interfaces; the proposed typed detection/custom messages are not implemented yet.
+- A 30-minute fixed-angle stationary-phone run completed with 27,014 encoded frames at 15.007 FPS and no additional alert after the existing latch. See [benchmark evidence and scope](docs/benchmark.md).
+- Ten assisted remove/place trials passed with CLEAR before placement and one new alert per trial. See [trial records and limitations](docs/zone-trials-2026-11-30.md).
+- A ten-minute empty-zone check completed with 9,005 encoded outputs and no additional alerts. See [scope and memory follow-up](docs/empty-zone-2026-11-30.md).
+- After four synthetic observer checks, one [physical USB camera unplug/replug](docs/usb-recovery-2026-11-30.md) recovered without an application restart in 3.417 seconds after observed device return. The empty-zone alert count stayed unchanged.
+- [Detector buffer ownership](docs/detector-memory-2026-11-30.md) was corrected and validated against the original: exact checked-image detection equivalence, the 19-test suite passing, and stable sampled detector RSS over ten minutes of live processing.
+- After six audio/timing helper tests, a [five-minute concurrent camera/microphone hardware test](docs/sensor-timing-2026-11-30.md) recorded 3,000 audio/timing messages with no missing audio sequence numbers and 15.008 FPS vision. Application receipt timing is documented; hardware synchronization and acoustic decision fusion are not claimed. Microphone capture was stopped and verified off afterward.
+
+- [Short-entry validation](docs/brief-crossings-2026-11-30.md) found five qualified detected appearances without an early alert across eight total attempts. Two longer attempts alerted after the two-second threshold; a boundary attempt is retained separately. Nine evidence-check regression tests passed.
+
+Source, evidence and reproducible commands are included in this repository. The next gates are recording/reviewing the demonstration video and completing the final submission links. [Implementation status](docs/implementation-status.md) reconciles actual interfaces with the proposal. A successful benchmark or recovery test alone does not establish Stage 3 completion.
+
 ## Weekly decision gates
 
 - **Nov 23:** If ROS 2 packaging is delayed, keep custom interfaces minimal and prioritize the detector-to-alert path.
@@ -31,4 +48,3 @@ This roadmap is dated from the Stage 2 work start on November 19, 2026. Required
 ## Public progress evidence
 
 Each milestone will be represented by at least one reproducible artifact: a commit, configuration file, test result, benchmark log, screenshot, short clip, or documented command. Claims will be labelled as either **target** or **measured result**.
-

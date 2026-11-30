@@ -1,5 +1,7 @@
 # RDK Edge Guardian — AI and ROS 2 Architecture
 
+This is the Stage 2 design. For the implemented November 30 graph, topic types, consolidated nodes and remaining gaps, see [Stage 3 implementation status](docs/implementation-status.md). Names and interfaces below are design contracts, not a claim that every planned component exists.
+
 ## 1. System data flow
 
 ```mermaid
@@ -88,4 +90,3 @@ Custom messages will live in `edge_guardian_interfaces` so perception and UI nod
 ## 7. Deployment and safety behavior
 
 One launch file starts the required nodes with a validated YAML configuration. Startup fails with a clear error when the model or required camera cannot be opened. The alert output never drives a motor in the initial release, so a false positive can produce only a visual/audio notification. The system publishes `STALE` when frames stop and never treats missing data as a safe scene.
-

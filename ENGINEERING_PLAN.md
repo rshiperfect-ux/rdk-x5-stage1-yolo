@@ -97,4 +97,3 @@ The benchmark report will include board/OS/runtime/model versions, input format 
 ## 5. Definition of done
 
 Stage 2 is done when the proposal, architecture, BOM, roadmap, five risks, planned repository structure, public community post, and updated showcase PR are all publicly linked. Stage 3 is done only after the camera-first system runs on the real RDK X5, BPU execution is evidenced, two workloads run concurrently, measurements replace targets, and the 3–7 minute public video includes at least 30 seconds of continuous AI operation.
-

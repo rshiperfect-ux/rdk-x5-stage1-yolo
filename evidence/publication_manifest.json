@@ -1,0 +1,356 @@
+{
+  "scope": "Public source, reports, summaries and eight explicitly approved stills; raw telemetry and system/IP logs excluded",
+  "prepared_on": "2026-11-30",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 687,
+      "sha256": "e5c0bfb2ed942b5bfa260496e9099ac7f8b2d405716cc53e82717b0f33b67cc1"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "bytes": 6779,
+      "sha256": "b9d33758598780bcb1a0ddbf0f6e1b346360e4d7141fdd6aadf6b2d757987bc7"
+    },
+    {
+      "path": "docs/audio-timing-prototype.md",
+      "bytes": 3870,
+      "sha256": "08de67a6fdf836106e6ede952210d99ce390169aa616896f272580173298f1c8"
+    },
+    {
+      "path": "docs/benchmark.md",
+      "bytes": 10426,
+      "sha256": "91bf0518c2e3dce40f08d34a9cde0adc0c56143f597abeaa69345d0d3a667092"
+    },
+    {
+      "path": "docs/brief-crossings-2026-11-30.md",
+      "bytes": 4664,
+      "sha256": "dd265f7fee596bd422d6d09ec192a78adbbf68fc5ce5f27b1aedf63117c104ff"
+    },
+    {
+      "path": "docs/detector-memory-2026-11-30.md",
+      "bytes": 4910,
+      "sha256": "6d7781d0d5c8a62a7071d403895259d3d4875773a11478feb8b01dd779facfb4"
+    },
+    {
+      "path": "docs/empty-zone-2026-11-30.md",
+      "bytes": 2983,
+      "sha256": "9e110862acd2046c00dd22ce753a25709a9d38283cfd23c3f68ab24dd32ff505"
+    },
+    {
+      "path": "docs/hardware-preflight-2026-11-19.md",
+      "bytes": 1941,
+      "sha256": "1e43934d3d89e9b48dace27123298c45f5dced9870416d90cd51b09a56fa97ad"
+    },
+    {
+      "path": "docs/implementation-status.md",
+      "bytes": 4892,
+      "sha256": "ef3e0571f5cf1401c9ebb8c5d82f61e81a05caf7539ebb525ab79f14718f26ed"
+    },
+    {
+      "path": "docs/live-ai-preview.md",
+      "bytes": 8702,
+      "sha256": "0c072037cbf1eea411a205f7fed6c071b847c4b5f45a33a6b0c0651a96571d35"
+    },
+    {
+      "path": "docs/public-package-validation.md",
+      "bytes": 1380,
+      "sha256": "84725c14397628acc6eefae733202b738ddb73cff9ac88587810bef10fe5ff5c"
+    },
+    {
+      "path": "docs/quick-start.md",
+      "bytes": 6545,
+      "sha256": "d460d1acaa08ec18f6f7305a7d20c68bc41b5c1d2cd0c696eaf0a436685bab22"
+    },
+    {
+      "path": "docs/ros2-prototype.md",
+      "bytes": 6999,
+      "sha256": "f87829fb265eb657d9d78d9897f7d1038dd845b452cf054fecb3b10d3c212ff0"
+    },
+    {
+      "path": "docs/sensor-timing-2026-11-30.md",
+      "bytes": 4473,
+      "sha256": "e35ffce5d62ef3a8233b5a8c983b0bd4c7e475d93994c922676e984084f98da6"
+    },
+    {
+      "path": "docs/stage3-demo-script-th.md",
+      "bytes": 9563,
+      "sha256": "fe3e227e42dc492bda07a8fd2e8e527641de93388e5084104d1b8e470463c5fa"
+    },
+    {
+      "path": "docs/usb-recovery-2026-11-30.md",
+      "bytes": 3242,
+      "sha256": "04dbafd32819ffc512a3e21c7d34c506485bea3d55fe0a4449449f455af7baac"
+    },
+    {
+      "path": "docs/zone-trials-2026-11-30.md",
+      "bytes": 2950,
+      "sha256": "720fb2e12bd18ee113b926076a4930e0edc8e65ee9cbd2d95b8f58651d5765e9"
+    },
+    {
+      "path": "ENGINEERING_PLAN.md",
+      "bytes": 6133,
+      "sha256": "4addbc82960288369fd615848e9fa1c142e6cd689c19d7b92448924104c91697"
+    },
+    {
+      "path": "evidence/README.md",
+      "bytes": 1193,
+      "sha256": "225a477182a87130e2b5978b16636e54f3fdd903ad2ea1acd37cfd0ef9aff994"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/benchmark_30_requested/README.md",
+      "bytes": 350,
+      "sha256": "a0333201973305de5977f0dbfb561b76670219ffb69af6995e9e45879ab90410"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/benchmark_baseline_15_requested/README.md",
+      "bytes": 347,
+      "sha256": "6f5aa7f77d66458728edd407df6b7db45b61e3ae6eb8934c6bdbe1745eb6d043"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/benchmark_manual_30ms/README.md",
+      "bytes": 353,
+      "sha256": "91d97a6e57790ccaf3a285c74b0e0d949d3625a87e7cdd79ecedba22f66aed8b"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/brief_crossings_20261130_233652/README.md",
+      "bytes": 525,
+      "sha256": "3b21dc11fae2c158c4b9ec40a35b2e5048919152cc4365d88cb124c228ccc879"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/brief_crossings_extra_20261130_233945/README.md",
+      "bytes": 504,
+      "sha256": "59cd967c52f9009d559e5a79550ed2127ef1c33712643188029010ba57106716"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/empty_zone_20261130_182917/end_scene.jpg",
+      "bytes": 57722,
+      "sha256": "7b4ef93e9ab806a64fb5277de4f6822ffff42c0dd1dbd9aff3cb77bddb0b0a9d"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/empty_zone_20261130_182917/README.md",
+      "bytes": 452,
+      "sha256": "b2db5730337aacd905d6ed4a469ed1b85cd17bde440c72b748f2fdc40a6a1111"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/empty_zone_20261130_182917/start_scene.jpg",
+      "bytes": 59950,
+      "sha256": "f233afa93b63d164369e4e613baa0858fdd892c8039233ccf06ed1afde16fffe"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/exposure_auto.jpg",
+      "bytes": 25872,
+      "sha256": "56e2528d6b8d75c0065d93d31c8b5ec077f9d516ab0e22baa803be4a04bf03b3"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/exposure_manual_30ms.jpg",
+      "bytes": 17066,
+      "sha256": "3575ae41c6b40f55a21f534ae45689b4d512917d41ec4523c8461a1161d84343"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/memory_profile_20261130_190508/README.md",
+      "bytes": 508,
+      "sha256": "93413220eae1c30e1dd58a66e989632190b59439f78b0014911e97bae7662b8a"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/README.md",
+      "bytes": 990,
+      "sha256": "bdc6f8833eefc493ecfee289a008953499aa5b10a8eba5353fd101d045b4bed7"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/sensor_timing_20261130_232235/README.md",
+      "bytes": 542,
+      "sha256": "b3d3a41036341da3a7385267cd9d479dd258730a38244b749c8cf452b71b5662"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/stage3_stable_angle_20261130_165111/README.md",
+      "bytes": 516,
+      "sha256": "5713a552ad6bd720a92d584f35d6801c61e75c1f45bc47d5340508b8bced76e6"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/stage3_stable_angle_20261130_165111/start_annotated.jpg",
+      "bytes": 65307,
+      "sha256": "50a2ca82f19f832a4e3de52116fa705174bd02852d25afce88e6a6c640736269"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/stage3_stable_angle_20261130_165111/start_scene.jpg",
+      "bytes": 50091,
+      "sha256": "b1df8eed16b1af0f4857631bf7aa0d22fbd48f297800289a530fea02604e5405"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/usb_recovery_20261130_184203/end_annotated.jpg",
+      "bytes": 72573,
+      "sha256": "a148004314e33c30529561348f57af42aa52880002a936bbb9ff9ea84b39b74f"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/usb_recovery_20261130_184203/README.md",
+      "bytes": 497,
+      "sha256": "3f71947830f5431f8b1eb0d45876990b0ce729b5dedb02699ce569f6f6e2a517"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/zone_trials_20261130_175627/end_annotated.jpg",
+      "bytes": 61299,
+      "sha256": "beaa4164ace21c5e9cff6f9f8b2b40f0b106aec04bce36d923855a6b603a6ba0"
+    },
+    {
+      "path": "evidence/ros2_benchmarks/zone_trials_20261130_175627/README.md",
+      "bytes": 446,
+      "sha256": "22b8055faadb4062cf56cff0a9b8fe48472d143d19646d00fac4862748e0e051"
+    },
+    {
+      "path": "evidence/stage3_runtime_versions.json",
+      "bytes": 480,
+      "sha256": "4e90884ae309c103e7d8a8bdcd19f3e952c139eecc281de66a8fa046b500e3cb"
+    },
+    {
+      "path": "launch/guardian_ros.launch.py",
+      "bytes": 1369,
+      "sha256": "c3659f138b60c13cdef1cb473281b4fe111ac31de434eb2d43dc807dc2649243"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 575,
+      "sha256": "69624a4ecb741e28b75d7f88d9613bab2fee7b54b6f16a1461cd9c474da27fe5"
+    },
+    {
+      "path": "PROPOSAL.md",
+      "bytes": 5619,
+      "sha256": "762e6919672f09af82d27c6f28c9eb26292bd166f61ed1b8667c4bd54cb50c89"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10759,
+      "sha256": "43c403b3a41506d6c3aef1246b27843c06add51d7ebf1f4938c84f1d1eea6f37"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 162,
+      "sha256": "21eae40a9566ebd3dff31647fd1f11bfed89293071b5c3b24e75bddfbea04875"
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 5962,
+      "sha256": "63753ac1f607dc6ccba1fa93b829c94bacaff0345c06cfe984e1342a661d5702"
+    },
+    {
+      "path": "src/ai_live_preview.py",
+      "bytes": 12943,
+      "sha256": "a049cacc0d5699a1f76a109d2db18029f2aea378efa99ef3501d8138b0720c5e"
+    },
+    {
+      "path": "src/benchmark_live.py",
+      "bytes": 3073,
+      "sha256": "313e64caae26d2be97dc9ccc491b4c43e11d87000b88ae6956b90c1f30e844b4"
+    },
+    {
+      "path": "src/bpu_detector.py",
+      "bytes": 2799,
+      "sha256": "2910fc3d60957c6dc1127801657768e61e77266c23ce46b1dcc114e42d7e68d7"
+    },
+    {
+      "path": "src/camera_preview.py",
+      "bytes": 8051,
+      "sha256": "7d9f12e3f38575c6866aaa064f2fdfd0a1d34519b33fff2620bf647ad882333e"
+    },
+    {
+      "path": "src/guardian_audio.py",
+      "bytes": 9422,
+      "sha256": "6421472127108965435235633f7259d7726da9f8b09c7081ac069e6aeb121248"
+    },
+    {
+      "path": "src/guardian_ros.py",
+      "bytes": 15949,
+      "sha256": "2595b2799033a36e980c558696d7c3d3dcd743b3ae0fb8b6cfc0dd66bf2f695b"
+    },
+    {
+      "path": "src/measure_stream.py",
+      "bytes": 1400,
+      "sha256": "4b83ed80888a7e20e522e88a0ca2005bf573df6782b7708af24bcf46f649368d"
+    },
+    {
+      "path": "src/observe_camera_recovery.py",
+      "bytes": 6071,
+      "sha256": "0c111407aa01dd3d80efdb9afd996f7bc63d21605d26d1e1ffe68331f0700e43"
+    },
+    {
+      "path": "src/preview_snapshot.py",
+      "bytes": 1298,
+      "sha256": "700db96c4d5ac07fe20a9ff394442c41c04dd0adc2f545e0feb8fa4e78e8e0ac"
+    },
+    {
+      "path": "src/profile_detector_memory.py",
+      "bytes": 4192,
+      "sha256": "f4aa0c4f51d782b935662f0f7f9da20a61a11a09bd710020cadde9b8e4061115"
+    },
+    {
+      "path": "src/record_sensor_timing.py",
+      "bytes": 3728,
+      "sha256": "b0cb9e9489621afcbf5a1f4a50044b2e25ad1464b0d65bb06e2bd8ac09c703a6"
+    },
+    {
+      "path": "src/record_zone_trials.py",
+      "bytes": 4903,
+      "sha256": "9c2c31ae3feb9f5a108da085eb04a0a5ac4fe06e252e58f2234be9e8a7fdd7a4"
+    },
+    {
+      "path": "src/review_brief_crossings.py",
+      "bytes": 4097,
+      "sha256": "55c16a97a98f951efb4f0575d667dff35efefa5e4744f2e06373e9211653fd32"
+    },
+    {
+      "path": "src/review_sensor_timing.py",
+      "bytes": 4214,
+      "sha256": "fee32abb4065c5eb5fa4a00976cf4911271cf7fd0fae801efb72bc0d1324e5fd"
+    },
+    {
+      "path": "src/sensor_timing.py",
+      "bytes": 1174,
+      "sha256": "6db883ac716efe05d63e3fb02c3d28cfde9a569ee5599be376dbf4074b096f04"
+    },
+    {
+      "path": "src/test_stream_recovery.py",
+      "bytes": 3213,
+      "sha256": "829a6a3bf17f9ee9e4b2397becc6ea8ba9cbe3de9c3a408dcdce11426043b14e"
+    },
+    {
+      "path": "src/tracking_rules.py",
+      "bytes": 5168,
+      "sha256": "fa51f1cff8722894ea2698c1759cae402b37957f2b76089b21768e5ff864cf2e"
+    },
+    {
+      "path": "src/yolo_camera_evidence.py",
+      "bytes": 8051,
+      "sha256": "e3e60e4179b528049424d65e1e21c58580106e46b944028c1a49be5628b0e5e1"
+    },
+    {
+      "path": "tests/test_benchmark_stats.py",
+      "bytes": 690,
+      "sha256": "31f555057dcdf8fc97e5007db5508e99fb2d63dfa99a850433e10fc800a19529"
+    },
+    {
+      "path": "tests/test_bpu_buffer_ownership.py",
+      "bytes": 2981,
+      "sha256": "d1ac4626bec4349486be58d3b3f4e6043e4fb956d4972f0c4b62fd80cc667f3b"
+    },
+    {
+      "path": "tests/test_brief_crossing_evidence.py",
+      "bytes": 2127,
+      "sha256": "2b330a3fd35be23cbab21c53b2f5d0de7e8395f315e33dd0fd5521f00a3109ba"
+    },
+    {
+      "path": "tests/test_camera_recovery_evidence.py",
+      "bytes": 1974,
+      "sha256": "83c3cbadf410e0f67a973b3eaa6389c03020ab96680513ccffd110cea76bf9ae"
+    },
+    {
+      "path": "tests/test_sensor_timing.py",
+      "bytes": 1810,
+      "sha256": "aa61dc9818f480a0a679ddf598452a35d2350b99d66b4de22fbbf0e980f6183a"
+    },
+    {
+      "path": "tests/test_tracking_rules.py",
+      "bytes": 5383,
+      "sha256": "9e666c201a7cc6ffb0269ea0144176ca7c5fa0d78770b078e1024c1590d054f5"
+    }
+  ]
+}

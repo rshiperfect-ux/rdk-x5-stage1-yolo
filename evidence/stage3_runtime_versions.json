@@ -1,0 +1,12 @@
+{
+  "checked_on": "2026-11-30",
+  "platform": "Linux-6.1.83-aarch64-with-glibc2.35",
+  "python": "3.10.12",
+  "opencv": "4.11.0",
+  "numpy": "1.26.4",
+  "ros_distro": "humble",
+  "model_path": "/app/pydev_demo/models/yolov5s_672x672_nv12.bin",
+  "model_sha256": "cfa6af709aa62c03bcb85fb46e73a29c64cb3ddb40a4cafab4160a809ceb57a9",
+  "libpostprocess_path": "/usr/lib/libpostprocess.so",
+  "libpostprocess_sha256": "bb605c952e13d239d236f3422817aed6f30249c27709eacd435480ea54f515a3"
+}

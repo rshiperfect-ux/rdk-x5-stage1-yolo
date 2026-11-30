@@ -1,5 +1,7 @@
 # RDK Edge Guardian — Stage 2 Project Proposal
 
+This proposal records Stage 2 scope and targets. [Stage 3 implementation status](docs/implementation-status.md) distinguishes implemented behavior from remaining design items and explains the limits of current measurements.
+
 ## 1. One-sentence concept
 
 RDK Edge Guardian is a privacy-first, on-device visual assistant that watches a user-defined indoor safety zone, detects and tracks relevant objects in real time on the RDK X5, and produces clear local alerts without sending camera frames to the cloud.
@@ -77,4 +79,3 @@ The public demo will show the live camera, detections with stable track IDs, a v
 ## 8. Scope control
 
 The required release is camera + BPU detection + CPU tracking + zone alerts + metrics. Audio fusion, a web dashboard, and additional models are stretch items. This ordering protects the final demo from optional hardware or integration delays.
-

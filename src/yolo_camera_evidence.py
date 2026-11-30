@@ -229,4 +229,3 @@ if __name__ == '__main__':
     t1 = time.time()
 
     print("draw result time is :", (t1 - t0))
-

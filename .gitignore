@@ -9,3 +9,17 @@ evidence/camera_evidence.jpg
 evidence/yolo_sample_result.jpg
 evidence/README.txt
 
+# Keep unrelated profiles and development screenshots local.
+evidence/discord_profiles/
+evidence/memory_profile_20261130/
+evidence/*.jpg
+!evidence/camera_evidence_02.jpg
+!evidence/yolo_camera_result_02.jpg
+
+# Public edition: runtime telemetry and system logs stay private.
+evidence/ros2_benchmarks/**/*.csv
+evidence/ros2_benchmarks/**/*.json
+evidence/ros2_benchmarks/**/*.jsonl
+evidence/ros2_benchmarks/**/*.log
+evidence/ros2_benchmarks/**/*.txt
+evidence/stage3_deployed_sources.json
